@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">简课表</string>
+    <string name="widget_today_label">今日课表</string>
+    <string name="widget_today_description">在桌面查看今日课程与下一节课</string>
+</resources>

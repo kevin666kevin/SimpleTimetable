@@ -1,0 +1,30 @@
+# Local build artifacts & releases (upload APK/IPA via GitHub Releases / Actions instead)
+*.apk
+*.aab
+*.ipa
+*.zip
+
+# Android / Gradle
+SimpleTimetable/.gradle/
+SimpleTimetable/build/
+SimpleTimetable/app/build/
+SimpleTimetable/local.properties
+SimpleTimetable/keystore/
+*.jks
+*.keystore
+*.iml
+.idea/
+captures/
+
+# iOS / Xcode / Local validator caches
+.ios-tools/
+SimpleTimetable-iOS/build/
+SimpleTimetable-iOS/DerivedData/
+SimpleTimetable-iOS/xcuserdata/
+*.xcarchive
+*.xcuserstate
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+*.log

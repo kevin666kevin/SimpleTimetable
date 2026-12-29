@@ -1,0 +1,24 @@
+# Xcode local settings and build products
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcarchive/
+*.ipa
+*.dSYM*
+.DS_Store
+.swiftpm/
+.build/
+
+# Local signing files, credentials and timetable exports
+*.mobileprovision
+*.p12
+*.p8
+*.pem
+*.key
+*.jks
+*.keystore
+.env
+.env.*
+timetables.json
+*.ics
